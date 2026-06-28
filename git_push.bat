@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set /p REMOTE="https://github.com/unknown07ps/cerberus.git"
+set REMOTE=https://github.com/unknown07ps/cerberus.git
 
 git init
 git add .
